@@ -31,5 +31,4 @@ Key objectives:
 3. Run the script: `python satis_analizi.py`
 
 ---
-**Author:** [Your Name]
-**LinkedIn:** [Your LinkedIn Link]
+**Author:** [Semih Üyük]
