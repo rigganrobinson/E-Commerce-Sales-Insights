@@ -21,8 +21,8 @@ Key objectives:
 * **Growth:** The data shows a steady upward trend in overall revenue, peaking in late summer.
 
 ## 📈 Visualizations
-![Sales Trends](sales_line_plot.png)
-![Correlation Heatmap](correlation_heatmap.png)
+![Sales Trends](image 1.png)
+![Correlation Heatmap](Figure_1.png)
 *(Note: Replace these with your actual screenshots uploaded to the repository)*
 
 ## ⚙️ Installation & Usage
